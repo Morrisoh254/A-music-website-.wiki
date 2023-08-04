@@ -1,0 +1,1 @@
+![](Flow-chart-of-our-system-It-generates-a-melody-with-favorite-music-input-and-music.png)
